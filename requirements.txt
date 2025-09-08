@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain_community
+langchain_core
+langchain_groq
+langchain_openai
+faiss-cpu
+streamlit
+tavily-python
+# conda activate "D:\Udemy\Complete_AgenticAI_Langgraph_Langchain\Python\venv"
+# pip install -r requirements.txt
